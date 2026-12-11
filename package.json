@@ -1,0 +1,23 @@
+{
+  "name": "opencode-skill-feature-flags",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone tooling for the feature-flags OpenCode skill",
+  "scripts": {
+    "test": "jest --runInBand",
+    "scan": "ts-node scripts/scan.ts",
+    "scan:enriched": "ts-node scripts/enrich.ts",
+    "remove": "ts-node scripts/remove.ts"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.2",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  },
+  "dependencies": {
+    "ts-morph": "25.0.1"
+  }
+}

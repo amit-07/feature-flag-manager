@@ -1,0 +1,9 @@
+import { FEATURES, useFeatureFlag } from './flags';
+import { OnlyUsedThere } from './x';
+
+const safeLocal = `safe`;
+if (useFeatureFlag(FEATURES.X)) {
+  fallback();
+} else {
+  consume(safeLocal, OnlyUsedThere);
+}

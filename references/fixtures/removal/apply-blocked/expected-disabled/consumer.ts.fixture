@@ -1,0 +1,2 @@
+import { FEATURES, useFeatureFlag } from './flags';
+if (!useFeatureFlag(FEATURES.X) || fallback()) blocked();

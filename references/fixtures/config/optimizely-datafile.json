@@ -1,0 +1,6 @@
+{
+  "featureFlags": [
+    { "id": "1001", "key": "optimizely-java-active", "rolloutId": "2001", "experimentIds": [], "variables": [{ "key": "colour", "type": "string" }] },
+    { "id": "1002", "key": "optimizely-dead", "rolloutId": "2002", "experimentIds": [], "variables": [] }
+  ]
+}

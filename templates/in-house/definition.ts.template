@@ -1,0 +1,8 @@
+/** Owner: {{OWNER}} · Scope: {{SCOPE}} · Default: {{DEFAULT}} */
+export const IN_HOUSE_FLAGS = {
+  '{{FLAG_NAME}}': {
+    default: {{DEFAULT}},
+    owner: '{{OWNER}}',
+    scope: '{{SCOPE}}',
+  },
+} as const;

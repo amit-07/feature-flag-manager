@@ -1,0 +1,7 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+const stored = useFeatureFlag(FEATURES.X);
+if (stored) {
+  throw new Error('stored');
+}
+export as namespace StoredNamespace;

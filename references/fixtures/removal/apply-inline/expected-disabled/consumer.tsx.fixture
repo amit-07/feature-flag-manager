@@ -1,0 +1,7 @@
+export function forms() {
+  disabledIfElse();
+  const ternary = disabledTernary();
+  const jsx = <>{<Disabled />}</>;
+  fallbackOr;
+  return { ternary, jsx };
+}

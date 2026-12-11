@@ -1,0 +1,1 @@
+export const FEATURES = { FLAG_A: 'FLAG_A' };

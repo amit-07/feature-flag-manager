@@ -1,0 +1,13 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+// This distinctive comment must stay exactly where it is.
+const before = 'before';  // preserve two spaces
+if (useFeatureFlag(FEATURES.X)) {
+  // only this branch is replaced
+  enabled();
+} else {
+  disabled();
+}
+const after = 'after';  // also preserve two spaces
+
+if (useFeatureFlag(FEATURES.Y)) other();

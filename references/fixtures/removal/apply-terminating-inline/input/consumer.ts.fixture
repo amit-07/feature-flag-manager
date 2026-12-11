@@ -1,0 +1,8 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function inlineTerminating() {
+  if (useFeatureFlag(FEATURES.X)) {
+    return 'A';
+  }
+  return 'B';
+}

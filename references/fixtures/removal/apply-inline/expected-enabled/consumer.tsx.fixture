@@ -1,0 +1,10 @@
+export function forms() {
+  enabledIfElse();
+
+  enabledIfOnly();
+
+  const ternary = enabledTernary();
+  const jsx = <>{<Enabled />}</>;
+  enabledAnd;
+  return { ternary, jsx };
+}

@@ -1,0 +1,11 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare function doA(): void;
+declare function doB(): void;
+
+export function nonTerminating() {
+  if (useFeatureFlag(FEATURES.X)) {
+    doA();
+  }
+  doB();
+}

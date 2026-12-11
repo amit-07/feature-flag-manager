@@ -1,0 +1,7 @@
+import { FEATURE_FLAGS } from './feature-flags';
+
+if (FEATURE_FLAGS.{{FLAG_NAME}}) {
+  // {{ENABLED_BEHAVIOUR}}
+} else {
+  // {{DISABLED_BEHAVIOUR}}
+}

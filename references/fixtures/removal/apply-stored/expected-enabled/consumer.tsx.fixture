@@ -1,0 +1,7 @@
+export function stored() {
+  enabledIfElse();
+  const ternary = enabledTernary();
+  const jsx = <>{<Enabled />}</>;
+  enabledAnd;
+  return { ternary, jsx };
+}

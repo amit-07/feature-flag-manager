@@ -1,0 +1,13 @@
+declare function afterContinue(): void;
+declare function afterBreak(): void;
+declare function ready(): boolean;
+
+export function loopTerminating() {
+  for (let i = 0; i < 3; i += 1) {
+    continue;
+  }
+
+  while (ready()) {
+    break;
+  }
+}

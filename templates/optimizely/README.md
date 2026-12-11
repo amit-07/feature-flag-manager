@@ -1,0 +1,3 @@
+# Optimizely introduction templates
+
+Apply the three templates together and replace every `{{PLACEHOLDER}}`. A local declaration does not create remote provider state; coordinate remote creation separately. `registerOptimizelyFlag` is not an Optimizely SDK API: it is a local no-op marker (for example `export const registerOptimizelyFlag = (_key: string): void => {};`) that the repository must provide. If the repository checks in its Optimizely datafile, skip `definition.ts.template`: the datafile's `featureFlags[].key` is already detected as the definition. Java gate templates are a planned fast-follow.

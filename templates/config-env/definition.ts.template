@@ -1,0 +1,8 @@
+/**
+ * Owner: {{OWNER}}
+ * Scope: {{SCOPE}}
+ * Default: {{DEFAULT}}
+ */
+export const FEATURE_FLAGS = {
+  {{FLAG_NAME}}: {{DEFAULT}},
+} as const;

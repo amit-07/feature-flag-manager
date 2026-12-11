@@ -1,0 +1,8 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+if (useFeatureFlag(FEATURES.X)) {
+  var selected = 1;
+} else {
+  disabled();
+}
+consume(selected);

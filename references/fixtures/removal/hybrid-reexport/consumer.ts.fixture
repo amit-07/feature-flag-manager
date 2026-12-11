@@ -1,0 +1,7 @@
+import { FEATURES } from '@common/AccessProvider';
+
+if (useFeatureFlag(FEATURES.FLAG_A)) {
+  enabled();
+} else {
+  disabled();
+}

@@ -1,0 +1,9 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+const orphan = 1;
+if (useFeatureFlag(FEATURES.X)) {
+  var selected = orphan;
+} else {
+  fallback();
+}
+consume(selected);

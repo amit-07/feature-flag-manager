@@ -1,0 +1,16 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function stored() {
+  const x = useFeatureFlag(FEATURES.X);
+  if (x) {
+    enabledIfElse();
+  } else {
+    disabledIfElse();
+  }
+  const ternary = x ? enabledTernary() : disabledTernary();
+  const jsx = <>{x ? <Enabled /> : <Disabled />}</>;
+  x && enabledAnd;
+  x || fallbackOr;
+  if (!x) disabledNegated();
+  return { ternary, jsx };
+}

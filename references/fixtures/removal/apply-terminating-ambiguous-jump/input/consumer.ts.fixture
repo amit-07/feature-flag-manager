@@ -1,0 +1,17 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare const y: boolean;
+declare function after(): void;
+
+export function ambiguousJump() {
+  for (let i = 0; i < 3; i += 1) {
+    if (useFeatureFlag(FEATURES.X)) {
+      if (y) {
+        continue;
+      } else {
+        continue;
+      }
+    }
+    after();
+  }
+}

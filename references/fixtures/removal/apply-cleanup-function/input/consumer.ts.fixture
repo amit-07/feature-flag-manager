@@ -1,0 +1,8 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+function helper() {}
+function liveHelper() {}
+export function exportedHelper() {}
+if (useFeatureFlag(FEATURES.X)) liveHelper();
+else helper();
+exportedHelper();

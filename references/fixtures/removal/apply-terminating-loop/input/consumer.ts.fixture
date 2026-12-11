@@ -1,0 +1,21 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare function afterContinue(): void;
+declare function afterBreak(): void;
+declare function ready(): boolean;
+
+export function loopTerminating() {
+  for (let i = 0; i < 3; i += 1) {
+    if (useFeatureFlag(FEATURES.X)) {
+      continue;
+    }
+    afterContinue();
+  }
+
+  while (ready()) {
+    if (useFeatureFlag(FEATURES.X)) {
+      break;
+    }
+    afterBreak();
+  }
+}

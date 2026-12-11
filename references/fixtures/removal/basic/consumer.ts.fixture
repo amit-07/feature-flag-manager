@@ -1,0 +1,7 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+if (useFeatureFlag(FEATURES.X)) {
+  enabled();
+} else {
+  disabled();
+}

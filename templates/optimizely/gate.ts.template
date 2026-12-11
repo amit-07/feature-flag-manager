@@ -1,0 +1,7 @@
+const enabled = optimizelyClient.isFeatureEnabled('{{FLAG_NAME}}', {{USER_ID}});
+
+if (enabled) {
+  // {{ENABLED_BEHAVIOUR}}
+} else {
+  // {{DISABLED_BEHAVIOUR}}
+}

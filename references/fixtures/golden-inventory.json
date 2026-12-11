@@ -1,0 +1,88 @@
+[
+  {
+    "name": "FEATURE_CONFIG_ACTIVE",
+    "mechanism": "config-env",
+    "callSites": [
+      "src/flags.ts:7"
+    ],
+    "definedIn": [
+      "flags.env:1"
+    ],
+    "state": "local-config",
+    "classification": "active"
+  },
+  {
+    "name": "FEATURE_CONFIG_DEAD",
+    "mechanism": "config-env",
+    "callSites": [],
+    "definedIn": [
+      "flags.env:2"
+    ],
+    "state": "local-config",
+    "classification": "dead-definition"
+  },
+  {
+    "name": "FEATURE_CONFIG_ORPHAN",
+    "mechanism": "config-env",
+    "callSites": [
+      "src/flags.ts:8"
+    ],
+    "definedIn": [],
+    "state": "local-config",
+    "classification": "orphan-reference"
+  },
+  {
+    "name": "house-active",
+    "mechanism": "in-house",
+    "callSites": [
+      "src/flags.ts:9"
+    ],
+    "definedIn": [
+      "src/flags.ts:4"
+    ],
+    "state": "unknown",
+    "classification": "active"
+  },
+  {
+    "name": "house-dead",
+    "mechanism": "in-house",
+    "callSites": [],
+    "definedIn": [
+      "src/flags.ts:5"
+    ],
+    "state": "unknown",
+    "classification": "dead-definition"
+  },
+  {
+    "name": "optimizely-dead",
+    "mechanism": "optimizely",
+    "callSites": [],
+    "definedIn": [
+      "config/optimizely-datafile.json:4"
+    ],
+    "state": "remote-unverified",
+    "classification": "dead-definition"
+  },
+  {
+    "name": "optimizely-java-active",
+    "mechanism": "optimizely",
+    "callSites": [
+      "src/FeatureDecisions.java:5"
+    ],
+    "definedIn": [
+      "config/optimizely-datafile.json:3"
+    ],
+    "state": "remote-unverified",
+    "classification": "active"
+  },
+  {
+    "name": "optimizely-java-orphan",
+    "mechanism": "optimizely",
+    "callSites": [
+      "src/FeatureDecisions.java:9"
+    ],
+    "definedIn": [],
+    "state": "remote-unverified",
+    "classification": "orphan-reference"
+  }
+]

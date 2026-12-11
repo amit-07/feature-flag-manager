@@ -1,0 +1,8 @@
+export function stored() {
+  disabledIfElse();
+  const ternary = disabledTernary();
+  const jsx = <>{<Disabled />}</>;
+  fallbackOr;
+  disabledNegated();
+  return { ternary, jsx };
+}

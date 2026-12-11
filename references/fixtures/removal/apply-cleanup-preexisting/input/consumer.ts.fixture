@@ -1,0 +1,16 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+function unusedBefore() {
+  if (useFeatureFlag(FEATURES.X)) {
+    enabled();
+  } else {
+    fallback();
+  }
+}
+const unusedArrow = () => {
+  if (useFeatureFlag(FEATURES.X)) {
+    enabled();
+  } else {
+    fallback();
+  }
+};

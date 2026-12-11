@@ -1,0 +1,9 @@
+describe('{{FLAG_NAME}}', () => {
+  it.each([
+    [true, '{{ENABLED_EXPECTATION}}'],
+    [false, '{{DISABLED_EXPECTATION}}'],
+  ])('uses the expected behaviour when enabled=%s', (enabled, expected) => {
+    // Arrange the config value (or inject `enabled`) into {{UNIT_UNDER_TEST}}.
+    expect({{UNIT_UNDER_TEST}}(enabled)).toBe(expected);
+  });
+});

@@ -1,0 +1,12 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function liveDeclaration() {
+  if (useFeatureFlag(FEATURES.X)) {
+    return helper();
+  }
+  return 'B';
+
+  function helper() {
+    return 'A';
+  }
+}

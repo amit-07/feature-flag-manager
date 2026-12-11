@@ -1,0 +1,7 @@
+declare function doA(): void;
+declare function doB(): void;
+
+export function nonTerminating() {
+  doA();
+  doB();
+}

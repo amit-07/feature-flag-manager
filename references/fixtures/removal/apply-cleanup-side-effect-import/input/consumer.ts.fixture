@@ -1,0 +1,5 @@
+import { FEATURES, useFeatureFlag } from './flags';
+import './polyfill';
+
+if (useFeatureFlag(FEATURES.X)) fallback();
+else enabled();

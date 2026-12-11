@@ -1,0 +1,7 @@
+/**
+ * Owner: {{OWNER}}
+ * Scope/targeting: {{SCOPE}}
+ * Safe local fallback: {{DEFAULT}}
+ * Remote Optimizely creation: {{REMOTE_CHANGE_OWNER}}
+ */
+registerOptimizelyFlag('{{FLAG_NAME}}');

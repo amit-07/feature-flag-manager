@@ -1,0 +1,9 @@
+describe('{{FLAG_NAME}}', () => {
+  it.each([
+    [true, '{{ENABLED_EXPECTATION}}'],
+    [false, '{{DISABLED_EXPECTATION}}'],
+  ])('uses the expected behaviour when enabled=%s', (enabled, expected) => {
+    const flags = { isEnabled: jest.fn().mockReturnValue(enabled) };
+    expect({{UNIT_UNDER_TEST}}(flags)).toBe(expected);
+  });
+});

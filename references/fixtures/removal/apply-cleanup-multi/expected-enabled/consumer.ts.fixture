@@ -1,0 +1,2 @@
+const used = 1;
+consume(used);

@@ -1,0 +1,4 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+if (useFeatureFlag(FEATURES.X)) enabled();
+if (useFeatureFlag(FEATURES.Y)) otherFlag();

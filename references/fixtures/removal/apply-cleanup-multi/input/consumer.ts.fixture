@@ -1,0 +1,5 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+const used = 1, orphan = 2;
+if (useFeatureFlag(FEATURES.X)) consume(used);
+else consume(orphan);

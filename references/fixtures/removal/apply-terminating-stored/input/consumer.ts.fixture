@@ -1,0 +1,9 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function storedTerminating() {
+  const x = useFeatureFlag(FEATURES.X);
+  if (x) {
+    return 'A';
+  }
+  return 'B';
+}

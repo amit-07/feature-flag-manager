@@ -1,0 +1,5 @@
+if (flags.isEnabled('{{FLAG_NAME}}')) {
+  // {{ENABLED_BEHAVIOUR}}
+} else {
+  // {{DISABLED_BEHAVIOUR}}
+}

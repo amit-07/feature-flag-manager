@@ -1,0 +1,11 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function nestedTerminating(outer: boolean) {
+  if (outer) {
+    if (useFeatureFlag(FEATURES.X)) {
+      return 'A';
+    }
+    return 'B';
+  }
+  return 'C';
+}

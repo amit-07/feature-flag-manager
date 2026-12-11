@@ -1,0 +1,14 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function templateTerminating(outer: boolean, value: string) {
+  if (outer) {
+    if (useFeatureFlag(FEATURES.X)) {
+      console.log(`first ${value}
+      second`);
+      return `third
+      fourth`;
+    }
+    return 'B';
+  }
+  return 'C';
+}

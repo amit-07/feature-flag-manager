@@ -1,0 +1,5 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export const z = 1;
+if (useFeatureFlag(FEATURES.X)) fallback();
+else consume(z);

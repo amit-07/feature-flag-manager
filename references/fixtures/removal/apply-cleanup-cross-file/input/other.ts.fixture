@@ -1,0 +1,5 @@
+import { FEATURES } from './flags';
+import { useFeatureFlag } from './hooks';
+import { shared } from './shared';
+
+if (useFeatureFlag(FEATURES.Y)) consume(shared);

@@ -1,0 +1,4 @@
+function liveHelper() {}
+export function exportedHelper() {}
+liveHelper();
+exportedHelper();

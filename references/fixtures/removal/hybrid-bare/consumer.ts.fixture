@@ -1,0 +1,7 @@
+import { FEATURES } from 'price-util';
+
+if (useFeatureFlag(FEATURES.FLAG_A)) {
+  enabled();
+} else {
+  disabled();
+}

@@ -1,0 +1,6 @@
+export function nestedTerminating(outer: boolean) {
+  if (outer) {
+    return 'B';
+  }
+  return 'C';
+}

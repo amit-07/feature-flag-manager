@@ -1,0 +1,40 @@
+{
+  "flag": "X",
+  "mechanism": "optimizely",
+  "keep": "enabled",
+  "callSites": [
+    {
+      "file": "src/consumer.ts",
+      "line": 3,
+      "form": "if-else",
+      "survivingBranch": "consequent",
+      "summary": "if-else: keep the enabled outcome (consequent)."
+    }
+  ],
+  "definition": {
+    "file": "src/flags.ts",
+    "line": 2,
+    "detail": "Remove FEATURES.X (\"X\")."
+  },
+  "importsToPrune": [
+    {
+      "file": "src/consumer.ts",
+      "line": 1,
+      "specifier": "FEATURES",
+      "detail": "Import binding FEATURES would be unused after planned gate collapses."
+    },
+    {
+      "file": "src/consumer.ts",
+      "line": 1,
+      "specifier": "useFeatureFlag",
+      "detail": "Import binding useFeatureFlag would be unused after planned gate collapses."
+    }
+  ],
+  "blocked": [],
+  "javaUnsupported": [],
+  "summary": {
+    "total": 1,
+    "planned": 1,
+    "blocked": 0
+  }
+}

@@ -1,0 +1,9 @@
+export function templateTerminating(outer: boolean, value: string) {
+  if (outer) {
+    console.log(`first ${value}
+      second`);
+    return `third
+      fourth`;
+  }
+  return 'C';
+}

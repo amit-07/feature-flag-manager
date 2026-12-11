@@ -1,0 +1,14 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare function cleanup(): void;
+
+export function tryFinally() {
+  if (useFeatureFlag(FEATURES.X)) {
+    try {
+      return 'A';
+    } finally {
+      cleanup();
+    }
+  }
+  return 'B';
+}

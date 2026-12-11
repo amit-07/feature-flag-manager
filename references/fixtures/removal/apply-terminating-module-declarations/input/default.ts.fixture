@@ -1,0 +1,7 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+if (useFeatureFlag(FEATURES.X)) {
+  throw new Error('default');
+}
+const defaultValue = 'default';
+export default defaultValue;

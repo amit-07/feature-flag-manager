@@ -1,0 +1,4 @@
+export const FEATURES = {
+  X: 'X',
+  Y: 'Y',
+};

@@ -1,0 +1,3 @@
+{
+  "activeAdapters": ["config-env", "in-house", "optimizely"]
+}

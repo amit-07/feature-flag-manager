@@ -1,0 +1,6 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+if (useFeatureFlag(FEATURES.X)) {
+  throw new Error('namespace');
+}
+export as namespace NamespaceExport;

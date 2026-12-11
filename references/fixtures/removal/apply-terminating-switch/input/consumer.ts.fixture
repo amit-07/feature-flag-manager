@@ -1,0 +1,16 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare function after(): void;
+
+export function switchTerminating(k: number) {
+  switch (k) {
+    case 1:
+      if (useFeatureFlag(FEATURES.X)) {
+        break;
+      }
+      after();
+      break;
+    default:
+      after();
+  }
+}

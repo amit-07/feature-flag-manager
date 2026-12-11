@@ -1,0 +1,11 @@
+describe('{{FLAG_NAME}}', () => {
+  it.each([
+    [true, '{{ENABLED_EXPECTATION}}'],
+    [false, '{{DISABLED_EXPECTATION}}'],
+  ])('uses the expected behaviour when enabled=%s', (enabled, expected) => {
+    const optimizelyClient = {
+      isFeatureEnabled: jest.fn().mockReturnValue(enabled),
+    };
+    expect({{UNIT_UNDER_TEST}}(optimizelyClient, {{USER_ID}})).toBe(expected);
+  });
+});

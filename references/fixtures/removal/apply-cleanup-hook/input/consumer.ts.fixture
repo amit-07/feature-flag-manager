@@ -1,0 +1,7 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+const cb = useCallback(() => {
+  callbackBody();
+}, []);
+if (useFeatureFlag(FEATURES.X)) fallback();
+else cb();

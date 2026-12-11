@@ -1,0 +1,8 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function throwingTerminating() {
+  if (useFeatureFlag(FEATURES.X)) {
+    throw new Error('A');
+  }
+  return 'B';
+}

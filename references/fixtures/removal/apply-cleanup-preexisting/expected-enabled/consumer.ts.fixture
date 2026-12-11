@@ -1,0 +1,6 @@
+function unusedBefore() {
+  enabled();
+}
+const unusedArrow = () => {
+  enabled();
+};

@@ -1,0 +1,19 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+export function forms() {
+  if (useFeatureFlag(FEATURES.X)) {
+    enabledIfElse();
+  } else {
+    disabledIfElse();
+  }
+
+  if (useFeatureFlag(FEATURES.X)) {
+    enabledIfOnly();
+  }
+
+  const ternary = useFeatureFlag(FEATURES.X) ? enabledTernary() : disabledTernary();
+  const jsx = <>{useFeatureFlag(FEATURES.X) ? <Enabled /> : <Disabled />}</>;
+  useFeatureFlag(FEATURES.X) && enabledAnd;
+  useFeatureFlag(FEATURES.X) || fallbackOr;
+  return { ternary, jsx };
+}

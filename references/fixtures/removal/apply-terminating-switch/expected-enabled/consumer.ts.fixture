@@ -1,0 +1,10 @@
+declare function after(): void;
+
+export function switchTerminating(k: number) {
+  switch (k) {
+    case 1:
+      break;
+    default:
+      after();
+  }
+}

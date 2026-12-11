@@ -1,0 +1,38 @@
+import React from 'react';
+import { Re } from './reexported';
+
+declare const obj: any;
+declare function f(): number;
+declare function dec(...args: unknown[]): any;
+
+const nestedCall = obj.f();
+const nullish = obj ?? f();
+const conditional = obj ? f() : 0;
+const arrayed = [f()];
+const templated = `${f()}`;
+const constructed = new Map();
+const optionalCall = obj?.f?.();
+const memberHook = React.useMemo(() => 1, []);
+const useMemoAlias = React.useMemo;
+const aliasedHook = useMemoAlias(() => 2, []);
+const decorated = @dec class {};
+const exportedLater = 1;
+const typeReferenced = { a: 1 };
+const templateReferenced = 1;
+const keptTemplate = `${templateReferenced}`;
+const decoratorReferenced = dec;
+@decoratorReferenced
+class DecoratorReference {}
+const defaultParameterReferenced = 1;
+function withDefault(value = defaultParameterReferenced) { return value; }
+const closureReferenced = 1;
+const closure = () => closureReferenced;
+var functionScoped = 1;
+function overloaded(value: string): void;
+function overloaded(value: unknown) {}
+export { exportedLater, Re };
+export type Shape = typeof typeReferenced;
+
+const element = <div />;
+consume(element, keptTemplate, DecoratorReference, withDefault, closure);
+fallback();

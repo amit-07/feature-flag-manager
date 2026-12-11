@@ -1,0 +1,12 @@
+import { FEATURES, useFeatureFlag } from './flags';
+
+declare const y: boolean;
+declare function doStuff(): void;
+
+export function ambiguousTerminating() {
+  if (useFeatureFlag(FEATURES.X)) {
+    if (y) return 'A';
+    doStuff();
+  }
+  return 'B';
+}
